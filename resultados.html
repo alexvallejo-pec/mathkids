@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MathKids | Resultados</title>
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/componentes.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Pantalla de resultados -->
+    <section class="pantalla resultados" id="pantalla-resultados">
+
+        <!-- Encabezado -->
+        <header class="mapa-encabezado">
+
+            <a aria-label="MathKids, inicio" class="marca" href="index.html">
+                <span class="marca-icono">✦</span> MATHKIDS
+            </a>
+
+            <div class="datos-explorador">
+                <span aria-hidden="true" class="avatar-mapa" id="avatar-resultados">👨‍🚀</span>
+                <span id="nombre-resultados">Explorador</span>
+            </div>
+
+        </header>
+
+        <!-- Contenido de resultados -->
+        <div class="resultados-contenido">
+
+            <span class="insignia">INFORME DE LA EXPEDICIÓN</span>
+
+            <div aria-hidden="true" class="resultado-ilustracion">🏆</div>
+
+            <h2 id="titulo-resultados">¡Misión completada!</h2>
+
+            <p class="resultados-descripcion" id="subtitulo-resultados">
+                ¡Buen trabajo, explorador! Mira cómo te fue.
+            </p>
+
+            <!-- Estrellas y reconocimiento -->
+            <div aria-label="Estrellas obtenidas" class="estrellas-resultados" id="estrellas-resultados">
+                ⭐
+            </div>
+
+            <p aria-live="polite" class="reconocimiento-resultados" id="reconocimiento-resultados"></p>
+
+            <!-- Resumen de métricas -->
+            <div class="resumen-metricas">
+
+                <article class="metrica">
+                    <span class="metrica-icono">⭐</span>
+                    <strong id="puntos-resultados">0</strong>
+                    <span>Puntos</span>
+                </article>
+
+                <article class="metrica">
+                    <span class="metrica-icono">✓</span>
+                    <strong id="correctas-resultados">0/10</strong>
+                    <span>Correctas</span>
+                </article>
+
+                <article class="metrica">
+                    <span class="metrica-icono">%</span>
+                    <strong id="porcentaje-resultados">0%</strong>
+                    <span>Precisión</span>
+                </article>
+
+            </div>
+
+            <!-- Mejor puntuación -->
+            <div class="detalle-record">
+                <span>🏅</span>
+                <p>
+                    <strong>Tu mejor puntuación</strong>
+                    <br>
+                    <span id="record-resultados">0 puntos</span>
+                </p>
+            </div>
+
+            <!-- Datos de la partida -->
+            <div class="datos-partida">
+                <span id="operacion-resultados">Planeta Suma</span>
+                <span id="nivel-resultados">Nivel Fácil</span>
+            </div>
+
+            <!-- Revisión de respuestas -->
+            <section aria-labelledby="titulo-revision" class="revision-resultados">
+
+                <h3 id="titulo-revision">Revisa tus respuestas</h3>
+
+                <div id="revision-respuestas"></div>
+
+            </section>
+
+            <!-- Ranking de exploradores -->
+            <section aria-labelledby="titulo-ranking" class="ranking-resultados">
+
+                <h3 id="titulo-ranking">Ranking de exploradores</h3>
+
+                <p class="ayuda-ranking">
+                    Mejores resultados guardados en este dispositivo.
+                </p>
+
+                <div id="lista-ranking"></div>
+
+            </section>
+
+            <!-- Botones de navegación -->
+            <div class="acciones-resultados">
+
+                <button class="boton-principal" id="btn-repetir-partida" type="button">
+                    Jugar otra vez
+                    <span aria-hidden="true">↻</span>
+                </button>
+
+                <button class="boton-secundario" id="btn-regresar-mapa-resultados" type="button">
+                    Elegir otro planeta
+                </button>
+
+                <button class="boton-secundario" id="btn-inicio-resultados" type="button">
+                    ← Volver al inicio
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Archivos JavaScript -->
+    <script src="js/navegacion.js" defer></script>
+    <script defer src="js/jugadores.js"></script>
+<script src="js/interfaz-explorador.js" defer></script>
+    <script src="js/repositorio.js" defer></script>
+    <script defer src="js/configuracion-niveles.js"></script>
+    <script defer src="js/historial.js"></script>
+    <script defer src="js/resultados.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MathKids | Registro</title>
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/componentes.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Pantalla de registro -->
+    <section class="pantalla registro" id="pantalla-registro">
+
+        <div class="registro-contenido">
+
+            <span class="insignia">PREPARA TU EXPEDICIÓN</span>
+
+            <h2>¡Hola, explorador!</h2>
+
+            <p class="registro-descripcion">
+                Elige tu nombre y tu compañero de aventuras para comenzar.
+            </p>
+
+            <!-- Nombre del jugador -->
+            <label for="nombre-jugador">Nombre del jugador</label>
+
+            <input autocomplete="off" id="nombre-jugador" maxlength="20"
+                placeholder="Escribe tu nombre" type="text">
+
+            <!-- Selección del personaje -->
+            <fieldset class="seleccion-personaje">
+
+                <legend>Elige tu personaje</legend>
+
+                <div class="personajes">
+
+                    <button aria-pressed="true" class="tarjeta-personaje seleccionado"
+                        data-personaje="astronauta" type="button">
+                        <span aria-hidden="true" class="personaje-icono">👨‍🚀</span>
+                        <span class="personaje-nombre">Astronauta</span>
+                    </button>
+
+                    <button aria-pressed="false" class="tarjeta-personaje"
+                        data-personaje="robot" type="button">
+                        <span aria-hidden="true" class="personaje-icono">🤖</span>
+                        <span class="personaje-nombre">Robot</span>
+                    </button>
+
+                    <button aria-pressed="false" class="tarjeta-personaje"
+                        data-personaje="alienigena" type="button">
+                        <span aria-hidden="true" class="personaje-icono">👽</span>
+                        <span class="personaje-nombre">Extraterrestre</span>
+                    </button>
+
+                </div>
+            </fieldset>
+
+            <!-- Mensaje de registro -->
+            <p aria-live="polite" class="mensaje-registro" id="mensaje-registro"></p>
+
+            <!-- Botones de navegación -->
+            <button class="boton-principal boton-iniciar" id="btn-continuar" type="button">
+                Iniciar expedición
+                <span aria-hidden="true">➜</span>
+            </button>
+
+            <button class="boton-secundario" id="btn-regresar" type="button">
+                ← Volver al inicio
+            </button>
+
+        </div>
+    </section>
+
+    <!-- Archivos JavaScript -->
+    <script src="js/navegacion.js" defer></script>
+    <script defer src="js/jugadores.js"></script>
+    <script src="js/repositorio.js" defer></script>
+    <script defer src="js/principal.js"></script>
+
+</body>
+</html>

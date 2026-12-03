@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathKids | Inicio</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/componentes.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Pantalla de bienvenida -->
+    <section class="pantalla bienvenida" id="pantalla-bienvenida">
+
+        <!-- Encabezado -->
+        <header class="encabezado">
+            <a href="index.html" aria-label="MathKids, inicio" class="marca">
+                <span class="marca-icono">✦</span> MATHKIDS
+            </a>
+
+            <span class="etiqueta-espacial">
+                EXPEDICIÓN MATEMÁTICA
+            </span>
+        </header>
+
+        <!-- Contenido principal -->
+        <div class="contenido-bienvenida">
+
+            <!-- Texto de bienvenida -->
+            <div class="texto-bienvenida">
+                <span class="insignia">¡UNA AVENTURA TE ESPERA!</span>
+
+                <h1>
+                    ¡Explora el universo
+                    <span>de los números!</span>
+                </h1>
+
+                <p class="descripcion">
+                    Prepárate para viajar por planetas increíbles, resolver desafíos matemáticos y convertirte en un auténtico explorador espacial.
+                </p>
+
+                <button class="boton-principal" id="btn-comenzar" type="button">
+                    Comenzar expedición
+                    <span aria-hidden="true">➜</span>
+                </button>
+
+                <button class="boton-secundario boton-historial-inicio" id="btn-ver-historial" type="button">
+                    🏆 Mis resultados anteriores
+                </button>
+
+                <p class="texto-inferior">
+                    Aprende · Juega · Descubre
+                </p>
+            </div>
+
+            <!-- Ilustración espacial -->
+            <div class="ilustracion-bienvenida" aria-hidden="true">
+                <div class="orbita orbita-externa"></div>
+                <div class="orbita orbita-interna"></div>
+
+                <!-- Imagen del planeta Tierra; conserva el lugar del planeta CSS anterior. -->
+                <img class="planeta planeta-principal" src="img/planeta-tierra.svg" alt="" draggable="false">
+
+                <div class="planeta planeta-pequeno"></div>
+                <!-- Planetas decorativos adicionales: también tienen animación flotante. -->
+                <div class="planeta planeta-secundario"></div>
+                <div class="planeta planeta-anillado"></div>
+
+                <div class="estrella estrella-uno">✦</div>
+                <div class="estrella estrella-dos">✧</div>
+                <div class="estrella estrella-tres">✦</div>
+                <div class="estrella estrella-cuatro">✦</div>
+                <div class="estrella estrella-cinco">✧</div>
+
+                <div class="astronauta">🚀</div>
+            </div>
+
+        </div>
+
+        <!-- Pie de página -->
+        <footer class="pie-pagina">
+            <span>© MathKids - Expedición Matemática</span>
+            <span>¡El universo de las matemáticas te espera!</span>
+        </footer>
+
+    </section>
+
+    <!-- Archivos JavaScript -->
+    <script src="js/navegacion.js" defer></script>
+    <script src="js/jugadores.js" defer></script>
+    <script src="js/repositorio.js" defer></script>
+    <script src="js/principal.js" defer></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var botonHistorial = document.getElementById("btn-ver-historial");
+
+            if (botonHistorial) {
+                botonHistorial.addEventListener("click", function () {
+                    MathKidsNavegacion.irA("historial.html");
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>

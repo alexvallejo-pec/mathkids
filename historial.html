@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathKids | Historial</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/componentes.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Pantalla de historial -->
+    <section class="pantalla historial" id="pantalla-historial">
+
+        <!-- Encabezado -->
+        <header class="mapa-encabezado">
+            <a href="index.html" aria-label="MathKids, inicio" class="marca">
+                <span class="marca-icono">✦</span> MATHKIDS
+            </a>
+
+            <div class="datos-explorador">
+                <span class="avatar-mapa" id="avatar-historial" aria-hidden="true">👨‍🚀</span>
+                <span id="nombre-historial">Explorador</span>
+            </div>
+        </header>
+
+        <!-- Contenido principal -->
+        <main class="historial-contenido">
+
+            <span class="insignia">BITÁCORA DEL EXPLORADOR</span>
+
+            <!-- Título y total de partidas -->
+            <div class="historial-titulo">
+                <div>
+                    <h2>Mis resultados anteriores</h2>
+                    <p>Consulta tus aventuras y descubre cuánto has avanzado.</p>
+                </div>
+
+                <div class="historial-total">
+                    <strong id="total-partidas-historial">0</strong>
+                    <span>partidas</span>
+                </div>
+            </div>
+
+            <!-- Mensaje cuando no existen partidas -->
+            <div class="historial-vacio" id="historial-vacio" hidden>
+                <span aria-hidden="true">🚀</span>
+                <h3>¡Tu aventura comienza aquí!</h3>
+                <p>
+                    Cuando completes tu primera partida, encontrarás tus resultados en esta bitácora.
+                </p>
+
+                <button class="boton-principal" id="btn-historial-comenzar" type="button">
+                    Comenzar expedición
+                </button>
+            </div>
+
+            <!-- Lista de resultados anteriores -->
+            <div class="lista-historial" id="lista-historial" aria-live="polite"></div>
+
+            <!-- Botones de navegación -->
+            <div class="historial-acciones">
+                <button class="boton-secundario" id="btn-historial-inicio" type="button">
+                    ← Volver al inicio
+                </button>
+
+                <button class="boton-principal" id="btn-historial-jugar" type="button">
+                    Nueva expedición →
+                </button>
+            </div>
+
+        </main>
+    </section>
+
+    <!-- JavaScript -->
+    <script src="js/navegacion.js" defer></script>
+    <script src="js/jugadores.js" defer></script>
+<script src="js/interfaz-explorador.js" defer></script>
+    <script src="js/repositorio.js" defer></script>
+    <script src="js/configuracion-niveles.js" defer></script>
+    <script src="js/historial.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,2291 @@
+/* ===== ESTILOS DE COMPONENTES REUTILIZABLES (contenido original) ===== */
+
+/* MATHKIDS - COMPONENTES COMPARTIDOS */
+
+/* APLICA A: logotipo/texto de marca MathKids. Selector: .marca */
+.marca {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+    /* text-decoration: decoración del texto (subrayado, etc.). */
+    text-decoration: none;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.8rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: 2px;
+}
+
+/* APLICA A: elementos con la clase .marca-icono. Selector: .marca-icono */
+.marca-icono {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--amarillo);
+}
+
+/* APLICA A: etiqueta pequeña decorativa (badge). Selector: .insignia */
+.insignia {
+    /* display: forma de presentación y distribución del elemento. */
+    display: inline-block;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 8px 15px;
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 22px;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(39,183,197,.15);
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #75E5E9;
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(39,183,197,.4);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 30px;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .75rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: 1.5px;
+}
+
+/* APLICA A: encabezado del mapa. Selector: .mapa-encabezado */
+.mapa-encabezado {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: space-between;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 20px;
+}
+
+/* APLICA A: caja con nombre/avatar del jugador. Selector: .datos-explorador */
+.datos-explorador {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 10px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 8px 16px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.09);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,255,255,.15);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 30px;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .avatar-mapa. Selector: .avatar-mapa */
+.avatar-mapa {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.7rem;
+}
+
+/* Apariencia uniforme para tarjetas interactivas */
+
+/* APLICA A: elementos con la clase .tarjeta-planeta. Selector: .tarjeta-planeta:focus-visible,
+.tarjeta-nivel:focus-visible,
+.tarjeta-personaje:focus-visible */
+.tarjeta-planeta:focus-visible,
+.tarjeta-nivel:focus-visible,
+.tarjeta-personaje:focus-visible {
+    /* outline: contorno exterior (útil para foco del teclado). */
+    outline: 3px solid var(--amarillo);
+    /* outline-offset: separación del contorno respecto al elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    outline-offset: 4px;
+}
+
+/* Ajustes de encabezados en pantallas pequeñas */
+
+/* ===== ESTILOS DE PANTALLA: bienvenida.css (reglas originales) ===== */
+
+/* MATHKIDS - PANTALLA DE BIENVENIDA */
+
+/* APLICA A: pantalla de bienvenida. Selector: .bienvenida */
+.bienvenida {
+    /* position: tipo de posicionamiento del elemento. */
+    position: relative;
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: space-between;
+    /* overflow: qué ocurre si el contenido excede el contenedor. */
+    overflow: hidden;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 25px 7% 20px;
+    /* background: fondo del elemento (color o imagen). */
+    background: radial-gradient(circle at 75% 45%,#9ec0df 0%,transparent 35%),linear-gradient(135deg,#07101d,#05090e);
+}
+
+/* APLICA A: elementos con la clase .encabezado. Selector: .encabezado */
+.encabezado {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: space-between;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 20px;
+}
+
+/* APLICA A: elementos con la clase .etiqueta-espacial. Selector: .etiqueta-espacial */
+.etiqueta-espacial {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #B8DCE7;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .8rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: 2px;
+}
+
+/* APLICA A: bloque principal de texto e ilustración de bienvenida. Selector: .contenido-bienvenida */
+.contenido-bienvenida {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+    grid-template-columns: 1.1fr .9fr;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 40px;
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 1200px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: auto;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 45px 0;
+}
+
+/* APLICA A: elementos con la clase .texto-bienvenida. Selector: .texto-bienvenida */
+.texto-bienvenida {
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 590px;
+}
+
+/* APLICA A: elementos con la clase .texto-bienvenida. Selector: .texto-bienvenida h1 */
+.texto-bienvenida h1 {
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(2.5rem,5vw,4.5rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.12;
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 25px;
+}
+
+/* APLICA A: elementos con la clase .texto-bienvenida. Selector: .texto-bienvenida h1 span */
+.texto-bienvenida h1 span {
+    /* display: forma de presentación y distribución del elemento. */
+    display: block;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--amarillo);
+}
+
+/* APLICA A: elementos con la clase .descripcion. Selector: .descripcion */
+.descripcion {
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 510px;
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 32px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #D3DFEB;
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(1rem,1.5vw,1.15rem);
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.8;
+}
+
+/* APLICA A: elementos con la clase .texto-inferior. Selector: .texto-inferior */
+.texto-inferior {
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 22px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #9CB2C9;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .9rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 700;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: 1px;
+}
+
+/* APLICA A: elementos con la clase .ilustracion-bienvenida. Selector: .ilustracion-bienvenida */
+.ilustracion-bienvenida {
+    /* position: tipo de posicionamiento del elemento. */
+    position: relative;
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: center;
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 470px;
+    /* aspect-ratio: proporción entre ancho y alto. */
+    aspect-ratio: 1;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: auto;
+}
+
+/* APLICA A: forma base de los planetas ilustrados. Selector: .planeta */
+.planeta {
+    /* position: tipo de posicionamiento del elemento. */
+    position: absolute;
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 50%;
+}
+
+/* APLICA A: imagen de la Tierra en la ilustración de bienvenida.
+   Si cambias width, cambias el tamaño del planeta; object-fit mantiene la imagen completa.
+   filter agrega una sombra luminosa sin dibujar un círculo de fondo. */
+.planeta-principal {
+    /* display: la imagen se comporta como bloque, sin espacio de línea sobrante. */
+    display: block;
+    /* width: tamaño de la Tierra dentro de la ilustración. Aumenta para hacerla más grande. */
+    width: 55%;
+    /* aspect-ratio: mantiene una caja cuadrada para el planeta. */
+    aspect-ratio: 1;
+    /* object-fit: muestra toda la imagen dentro de la caja sin recortarla. */
+    object-fit: contain;
+    /* filter: sombra suave alrededor de la imagen del planeta. */
+    filter: drop-shadow(0 0 28px rgba(39,183,197,.38));
+    /* animation: conserva el movimiento flotante original del planeta. */
+    animation: flotar 4s ease-in-out infinite;
+}
+
+/* APLICA A: elementos con la clase .planeta-pequeno. Selector: .planeta-pequeno */
+.planeta-pequeno {
+    /* top: distancia desde el borde superior de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    top: 12%;
+    /* right: distancia desde el borde derecho de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    right: 10%;
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 15%;
+    /* aspect-ratio: proporción entre ancho y alto. */
+    aspect-ratio: 1;
+    /* background: fondo del elemento (color o imagen). */
+    background: linear-gradient(135deg,#FFCE6C,#FF766C);
+    /* box-shadow: sombra alrededor del elemento. */
+    box-shadow: 0 0 30px rgba(255,185,56,.3);
+    /* animation: atajo para animación, duración y repetición. */
+    animation: flotar 4.6s ease-in-out infinite;
+    /* animation-delay: espera antes de iniciar la animación. */
+    animation-delay: .5s;
+}
+
+/* APLICA A: línea orbital decorativa. Selector: .orbita */
+.orbita {
+    /* position: tipo de posicionamiento del elemento. */
+    position: absolute;
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,255,255,.25);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 50%;
+}
+
+/* APLICA A: elementos con la clase .orbita-externa. Selector: .orbita-externa */
+.orbita-externa {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 90%;
+    /* height: alto del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    height: 45%;
+    /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+    transform: rotate(-35deg);
+}
+
+/* APLICA A: elementos con la clase .orbita-interna. Selector: .orbita-interna */
+.orbita-interna {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 75%;
+    /* height: alto del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    height: 35%;
+    /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+    transform: rotate(45deg);
+}
+
+/* APLICA A: ilustración del astronauta. Selector: .astronauta */
+.astronauta {
+    /* position: tipo de posicionamiento del elemento. */
+    position: absolute;
+    /* right: distancia desde el borde derecho de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    right: 8%;
+    /* bottom: distancia desde el borde inferior de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    bottom: 16%;
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(2.5rem,5vw,4rem);
+    /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+    transform: rotate(-15deg);
+}
+
+/* APLICA A: estrella decorativa. Selector: .estrella */
+.estrella {
+    /* position: tipo de posicionamiento del elemento. */
+    position: absolute;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--amarillo);
+}
+
+/* APLICA A: elementos con la clase .estrella-uno. Selector: .estrella-uno */
+.estrella-uno {
+    /* top: distancia desde el borde superior de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    top: 15%;
+    /* left: distancia desde el borde izquierdo de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    left: 18%;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 2rem;
+}
+
+/* APLICA A: elementos con la clase .estrella-dos. Selector: .estrella-dos */
+.estrella-dos {
+    /* right: distancia desde el borde derecho de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    right: 5%;
+    /* top: distancia desde el borde superior de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    top: 45%;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 2.5rem;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--turquesa);
+}
+
+/* APLICA A: elementos con la clase .estrella-tres. Selector: .estrella-tres */
+.estrella-tres {
+    /* bottom: distancia desde el borde inferior de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    bottom: 12%;
+    /* left: distancia desde el borde izquierdo de referencia. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    left: 18%;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.5rem;
+}
+
+/* APLICA A: pie de página. Selector: .pie-pagina */
+.pie-pagina {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: space-between;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 15px;
+    /* padding-top: relleno interior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    padding-top: 20px;
+    /* border-top: borde superior. */
+    border-top: 1px solid rgba(255,255,255,.12);
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #9CB2C9;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .8rem;
+}
+
+/* APLICA A: botón para abrir historial desde bienvenida. Selector: .boton-historial-inicio */
+.boton-historial-inicio {
+    /* display: forma de presentación y distribución del elemento. */
+    display: block;
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 12px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #E4EEF7;
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: rgba(255,255,255,.28);
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.07);
+}
+
+/* APLICA A: elementos con la clase .boton-historial-inicio. Selector: .boton-historial-inicio:hover */
+.boton-historial-inicio:hover {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* background: fondo del elemento (color o imagen). */
+    background: #fff;
+}
+
+/* ===== ESTILOS DE PANTALLA: registro.css (reglas originales) ===== */
+
+/* MATHKIDS - REGISTRO Y PERSONAJES */
+
+/* APLICA A: fondo y distribución de pantalla de registro. Selector: .registro */
+.registro {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* place-items: alineación de elementos en ambos ejes. */
+    place-items: center;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 35px 6%;
+    /* background: fondo del elemento (color o imagen). */
+    background: radial-gradient(circle at 15% 20%,rgba(39,183,197,.18),transparent 28%),linear-gradient(135deg,#07101d,#05090e);
+}
+
+/* APLICA A: panel blanco del formulario de registro. Selector: .registro-contenido */
+.registro-contenido {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: stretch;
+    /* width: ancho del elemento. */
+    width: min(100%,620px);
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: clamp(25px,5vw,45px);
+    /* background: fondo del elemento (color o imagen). */
+    background: var(--blanco);
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* border-radius: redondeo de las esquinas. Aumenta para esquinas más redondeadas; 0 deja esquinas rectas. */
+    border-radius: var(--radio-tarjeta);
+    /* box-shadow: sombra alrededor del elemento. */
+    box-shadow: 0 20px 60px rgba(0,0,0,.22);
+}
+
+/* APLICA A: panel blanco del formulario de registro (selector combinado). Selector: .registro-contenido .insignia */
+.registro-contenido .insignia {
+    /* align-self: alineación individual del elemento. */
+    align-self: flex-start;
+}
+
+/* APLICA A: panel blanco del formulario de registro (selector combinado). Selector: .registro-contenido h2 */
+.registro-contenido h2 {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 10px;
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(2rem,6vw,2.7rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .registro-descripcion. Selector: .registro-descripcion */
+.registro-descripcion {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 25px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #5E6F82;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.6;
+}
+
+/* APLICA A: panel blanco del formulario de registro (selector combinado). Selector: .registro-contenido label,.seleccion-personaje legend */
+.registro-contenido label,.seleccion-personaje legend {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 8px;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: panel blanco del formulario de registro (selector combinado). Selector: .registro-contenido input */
+.registro-contenido input {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 50px;
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 24px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 12px 15px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* background: fondo del elemento (color o imagen). */
+    background: var(--gris-claro);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid #D8E0E9;
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 12px;
+}
+
+/* APLICA A: panel blanco del formulario de registro (selector combinado). Selector: .registro-contenido input:focus */
+.registro-contenido input:focus {
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: var(--turquesa);
+}
+
+/* APLICA A: elementos con la clase .seleccion-personaje. Selector: .seleccion-personaje */
+.seleccion-personaje {
+    /* min-width: ancho mínimo. */
+    min-width: 0;
+    /* border: borde: grosor, estilo y color. */
+    border: 0;
+}
+
+/* APLICA A: elementos con la clase .seleccion-personaje. Selector: .seleccion-personaje legend */
+.seleccion-personaje legend {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 12px;
+}
+
+/* APLICA A: cuadrícula de tarjetas de personajes. Selector: .personajes */
+.personajes {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 12px;
+}
+
+/* APLICA A: tarjetas para elegir avatar. Selector: .tarjeta-personaje */
+.tarjeta-personaje {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 9px;
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 125px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 14px 8px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* background: fondo del elemento (color o imagen). */
+    background: #F7F9FC;
+    /* border: borde: grosor, estilo y color. */
+    border: 2px solid #E3E9F0;
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 16px;
+    /* transition: suavidad y duración de cambios visuales. */
+    transition: var(--transicion);
+}
+
+/* APLICA A: elementos con la clase .tarjeta-personaje. Selector: .tarjeta-personaje:hover */
+.tarjeta-personaje:hover {
+    /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+    transform: translateY(-3px);
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: var(--turquesa);
+}
+
+/* APLICA A: elementos con la clase .tarjeta-personaje.seleccionado. Selector: .tarjeta-personaje.seleccionado */
+.tarjeta-personaje.seleccionado {
+    /* background: fondo del elemento (color o imagen). */
+    background: #E9FAFB;
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: var(--turquesa);
+    /* box-shadow: sombra alrededor del elemento. */
+    box-shadow: 0 0 0 3px rgba(39,183,197,.12);
+}
+
+/* APLICA A: emoji/icono del personaje. Selector: .personaje-icono */
+.personaje-icono {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 2.8rem;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.2;
+}
+
+/* APLICA A: elementos con la clase .personaje-nombre. Selector: .personaje-nombre */
+.personaje-nombre {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .9rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* text-align: alineación horizontal del texto. */
+    text-align: center;
+}
+
+/* APLICA A: elementos con la clase .mensaje-registro. Selector: .mensaje-registro */
+.mensaje-registro {
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 25px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 14px 0 8px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #B94C43;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .mensaje-registro.exito. Selector: .mensaje-registro.exito */
+.mensaje-registro.exito {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #16845B;
+}
+
+/* APLICA A: botón Continuar del registro (se combina con .boton-principal). Selector: .boton-iniciar */
+.boton-iniciar {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+}
+
+/* APLICA A: panel blanco del formulario de registro (selector combinado). Selector: .registro-contenido>.boton-secundario */
+.registro-contenido>.boton-secundario {
+    /* align-self: alineación individual del elemento. */
+    align-self: center;
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 20px;
+}
+
+/* ===== ESTILOS DE PANTALLA: mapa.css (reglas originales) ===== */
+
+/* MATHKIDS - MAPA DE PLANETAS */
+
+/* APLICA A: pantalla de selección de operación. Selector: .mapa */
+.mapa {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 25px 7% 45px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+    /* background: fondo del elemento (color o imagen). */
+    background: radial-gradient(circle at 50% 42%,rgba(75,128,166,.28),transparent 42%),linear-gradient(135deg,#07101d,#05090e);
+}
+
+/* APLICA A: elementos con la clase .mapa-contenido. Selector: .mapa-contenido */
+.mapa-contenido {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 1100px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 55px auto 0;
+    /* text-align: alineación horizontal del texto. */
+    text-align: center;
+}
+
+/* APLICA A: elementos con la clase .mapa-contenido. Selector: .mapa-contenido .insignia */
+.mapa-contenido .insignia {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 15px;
+}
+
+/* APLICA A: elementos con la clase .mapa-contenido. Selector: .mapa-contenido h2 */
+.mapa-contenido h2 {
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(2rem,4vw,3.2rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.15;
+}
+
+/* APLICA A: elementos con la clase .mapa-descripcion. Selector: .mapa-descripcion */
+.mapa-descripcion {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 14px auto 35px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C7D5E4;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.05rem;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.6;
+}
+
+/* APLICA A: cuadrícula de tarjetas de planetas. Selector: .planetas-grid */
+.planetas-grid {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 18px;
+}
+
+/* APLICA A: tarjetas de operaciones/planetas en el mapa. Selector: .tarjeta-planeta */
+.tarjeta-planeta {
+    /* position: tipo de posicionamiento del elemento. */
+    position: relative;
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 10px;
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 245px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 24px 14px 20px;
+    /* overflow: qué ocurre si el contenido excede el contenedor. */
+    overflow: hidden;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.07);
+    /* border: borde: grosor, estilo y color. */
+    border: 2px solid rgba(255,255,255,.13);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 22px;
+    /* transition: suavidad y duración de cambios visuales. */
+    transition: var(--transicion);
+}
+
+/* APLICA A: elementos con la clase .tarjeta-planeta. Selector: .tarjeta-planeta:hover */
+.tarjeta-planeta:hover {
+    /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+    transform: translateY(-6px);
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: rgba(39,183,197,.75);
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.11);
+}
+
+/* APLICA A: elementos con la clase .tarjeta-planeta.seleccionado. Selector: .tarjeta-planeta.seleccionado */
+.tarjeta-planeta.seleccionado {
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: var(--turquesa);
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(39,183,197,.13);
+    /* box-shadow: sombra alrededor del elemento. */
+    box-shadow: 0 0 0 3px rgba(39,183,197,.12),0 15px 35px rgba(0,0,0,.15);
+}
+
+/* Imágenes de los planetas */
+
+/* APLICA A: ilustración del planeta en la tarjeta. Selector: .planeta-ilustracion */
+.planeta-ilustracion {
+    /* display: forma de presentación y distribución del elemento. */
+    display: block;
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 112px;
+    /* height: alto del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    height: 112px;
+    /* object-fit: cómo se ajusta una imagen dentro de su caja. */
+    object-fit: contain;
+    /* filter: efecto visual como brillo o desenfoque. */
+    filter: drop-shadow(0 8px 14px rgba(0,0,0,.2));
+    /* animation: atajo para animación, duración y repetición. */
+    animation: flotar 4s ease-in-out infinite;
+}
+
+/* Cada planeta tiene un pequeño retraso para que no se muevan igual */
+
+/* APLICA A: elementos con la clase .planeta-resta. Selector: .planeta-resta .planeta-ilustracion */
+.planeta-resta .planeta-ilustracion {
+    /* animation-delay: espera antes de iniciar la animación. */
+    animation-delay: .5s;
+}
+
+/* APLICA A: elementos con la clase .planeta-multiplicacion. Selector: .planeta-multiplicacion .planeta-ilustracion */
+.planeta-multiplicacion .planeta-ilustracion {
+    /* animation-delay: espera antes de iniciar la animación. */
+    animation-delay: 1s;
+}
+
+/* APLICA A: elementos con la clase .planeta-division. Selector: .planeta-division .planeta-ilustracion */
+.planeta-division .planeta-ilustracion {
+    /* animation-delay: espera antes de iniciar la animación. */
+    animation-delay: 1.5s;
+}
+
+/* APLICA A: elementos con la clase .planeta-simbolo. Selector: .planeta-simbolo */
+.planeta-simbolo {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* place-items: alineación de elementos en ambos ejes. */
+    place-items: center;
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 43px;
+    /* height: alto del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    height: 43px;
+    /* margin-top: margen exterior superior. */
+    margin-top: -3px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* background: fondo del elemento (color o imagen). */
+    background: var(--amarillo);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 50%;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.5rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .planeta-resta. Selector: .planeta-resta .planeta-simbolo */
+.planeta-resta .planeta-simbolo {
+    /* background: fondo del elemento (color o imagen). */
+    background: #FF8B78;
+}
+
+/* APLICA A: elementos con la clase .planeta-multiplicacion. Selector: .planeta-multiplicacion .planeta-simbolo */
+.planeta-multiplicacion .planeta-simbolo {
+    /* background: fondo del elemento (color o imagen). */
+    background: #65D5D2;
+}
+
+/* APLICA A: elementos con la clase .planeta-division. Selector: .planeta-division .planeta-simbolo */
+.planeta-division .planeta-simbolo {
+    /* background: fondo del elemento (color o imagen). */
+    background: #B8A1FF;
+}
+
+/* APLICA A: elementos con la clase .planeta-titulo. Selector: .planeta-titulo */
+.planeta-titulo {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.05rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .planeta-detalle. Selector: .planeta-detalle */
+.planeta-detalle {
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 190px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C7D5E4;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .85rem;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.45;
+}
+
+/* APLICA A: elementos con la clase .mapa-accion. Selector: .mapa-accion */
+.mapa-accion {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 15px;
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 30px;
+}
+
+/* APLICA A: elementos con la clase .mapa-accion. Selector: .mapa-accion p */
+.mapa-accion p {
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 24px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #A9DDE2;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .mapa-accion. Selector: .mapa-accion .boton-principal */
+.mapa-accion .boton-principal {
+    /* min-width: ancho mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-width: 260px;
+}
+
+/* Acceso para regresar a la pantalla de bienvenida */
+
+/* APLICA A: elementos con la clase .mapa-encabezado-acciones. Selector: .mapa-encabezado-acciones */
+.mapa-encabezado-acciones {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: flex-end;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 12px;
+}
+
+/* APLICA A: elementos con la clase .boton-inicio-mapa. Selector: .boton-inicio-mapa */
+.boton-inicio-mapa {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 10px 15px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #D5E3EF;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.07);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,255,255,.2);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 24px;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .85rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+    /* transition: suavidad y duración de cambios visuales. */
+    transition: var(--transicion);
+}
+
+/* APLICA A: elementos con la clase .boton-inicio-mapa. Selector: .boton-inicio-mapa:hover */
+.boton-inicio-mapa:hover {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* background: fondo del elemento (color o imagen). */
+    background: var(--amarillo);
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: var(--amarillo);
+}
+
+/* Desactiva el movimiento si el usuario lo prefiere */
+
+/* ===== ESTILOS DE PANTALLA: dificultad.css (reglas originales) ===== */
+
+/* MATHKIDS - SELECCIÓN DE DIFICULTAD */
+
+/* APLICA A: pantalla de selección de nivel. Selector: .dificultad */
+.dificultad {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 25px 7% 45px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+    /* background: fondo del elemento (color o imagen). */
+    background: radial-gradient(circle at 50% 42%,rgba(75,128,166,.28),transparent 42%),linear-gradient(135deg,#07101d,#05090e);
+}
+
+/* APLICA A: elementos con la clase .dificultad-contenido. Selector: .dificultad-contenido */
+.dificultad-contenido {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 1000px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 35px auto 0;
+    /* text-align: alineación horizontal del texto. */
+    text-align: center;
+}
+
+/* APLICA A: elementos con la clase .enlace-volver. Selector: .enlace-volver */
+.enlace-volver {
+    /* display: forma de presentación y distribución del elemento. */
+    display: block;
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 28px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 8px 0;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #B8DCE7;
+    /* background: fondo del elemento (color o imagen). */
+    background: none;
+    /* border: borde: grosor, estilo y color. */
+    border: 0;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .enlace-volver. Selector: .enlace-volver:hover */
+.enlace-volver:hover {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--amarillo);
+}
+
+/* APLICA A: elementos con la clase .dificultad-contenido>.insignia. Selector: .dificultad-contenido>.insignia */
+.dificultad-contenido>.insignia {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 18px;
+}
+
+/* APLICA A: elementos con la clase .planeta-seleccionado. Selector: .planeta-seleccionado */
+.planeta-seleccionado {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 17px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 0 auto 25px;
+}
+
+/* APLICA A: elementos con la clase .planeta-seleccionado>span. Selector: .planeta-seleccionado>span */
+.planeta-seleccionado>span {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 3.5rem;
+}
+
+/* APLICA A: elementos con la clase .planeta-seleccionado. Selector: .planeta-seleccionado div */
+.planeta-seleccionado div {
+    /* text-align: alineación horizontal del texto. */
+    text-align: left;
+}
+
+/* APLICA A: elementos con la clase .planeta-seleccionado. Selector: .planeta-seleccionado p */
+.planeta-seleccionado p {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #8FDDE2;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .7rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: 1.5px;
+}
+
+/* APLICA A: elementos con la clase .planeta-seleccionado. Selector: .planeta-seleccionado h2 */
+.planeta-seleccionado h2 {
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(1.7rem,4vw,2.5rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .dificultad-contenido. Selector: .dificultad-contenido h3 */
+.dificultad-contenido h3 {
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(1.5rem,3vw,2.2rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .dificultad-descripcion. Selector: .dificultad-descripcion */
+.dificultad-descripcion {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 10px 0 30px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C7D5E4;
+}
+
+/* APLICA A: cuadrícula de tarjetas de dificultad. Selector: .niveles-grid */
+.niveles-grid {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 18px;
+}
+
+/* APLICA A: tarjetas de dificultad. Selector: .tarjeta-nivel */
+.tarjeta-nivel {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 11px;
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 220px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 22px 15px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.07);
+    /* border: borde: grosor, estilo y color. */
+    border: 2px solid rgba(255,255,255,.14);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 22px;
+    /* transition: suavidad y duración de cambios visuales. */
+    transition: var(--transicion);
+}
+
+/* APLICA A: elementos con la clase .tarjeta-nivel. Selector: .tarjeta-nivel:hover */
+.tarjeta-nivel:hover {
+    /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+    transform: translateY(-5px);
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.11);
+}
+
+/* APLICA A: elementos con la clase .tarjeta-nivel.seleccionado. Selector: .tarjeta-nivel.seleccionado */
+.tarjeta-nivel.seleccionado {
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: var(--turquesa);
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(39,183,197,.13);
+    /* box-shadow: sombra alrededor del elemento. */
+    box-shadow: 0 0 0 3px rgba(39,183,197,.12);
+}
+
+/* APLICA A: elementos con la clase .nivel-icono. Selector: .nivel-icono */
+.nivel-icono {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 3.3rem;
+}
+
+/* APLICA A: elementos con la clase .nivel-nombre. Selector: .nivel-nombre */
+.nivel-nombre {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.35rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .nivel-detalle. Selector: .nivel-detalle */
+.nivel-detalle {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #D4E1EC;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 700;
+}
+
+/* APLICA A: elementos con la clase .nivel-rango. Selector: .nivel-rango */
+.nivel-rango {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 6px 12px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #A9DDE2;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(39,183,197,.12);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 20px;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .78rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .nivel-intermedio. Selector: .nivel-intermedio .nivel-rango */
+.nivel-intermedio .nivel-rango {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #FFD58A;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,185,56,.12);
+}
+
+/* APLICA A: elementos con la clase .nivel-avanzado. Selector: .nivel-avanzado .nivel-rango */
+.nivel-avanzado .nivel-rango {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #FFAAA2;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,118,108,.12);
+}
+
+/* APLICA A: elementos con la clase .dificultad-accion. Selector: .dificultad-accion */
+.dificultad-accion {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 16px;
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 30px;
+}
+
+/* APLICA A: elementos con la clase .dificultad-accion. Selector: .dificultad-accion p */
+.dificultad-accion p {
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 24px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #A9DDE2;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .dificultad-accion. Selector: .dificultad-accion .boton-principal */
+.dificultad-accion .boton-principal {
+    /* min-width: ancho mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-width: 270px;
+}
+
+/* ===== ESTILOS DE PANTALLA: juego.css (reglas originales) ===== */
+
+/* MATHKIDS - PANTALLA DE JUEGO */
+
+/* APLICA A: pantalla del juego. Selector: .juego */
+.juego {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 22px 6% 35px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+    /* background: fondo del elemento (color o imagen). */
+    background: radial-gradient(circle at 50% 38%,rgba(75,128,166,.28),transparent 42%),linear-gradient(135deg,#07101d,#05090e);
+}
+
+/* APLICA A: elementos con la clase .juego-encabezado. Selector: .juego-encabezado */
+.juego-encabezado {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: space-between;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 18px;
+}
+
+/* APLICA A: elementos con la clase .juego-datos. Selector: .juego-datos */
+.juego-datos {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 10px;
+    /* flex-wrap: si los elementos flex pueden pasar a otra fila. */
+    flex-wrap: wrap;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: flex-end;
+}
+
+/* APLICA A: elementos con la clase .juego-datos. Selector: .juego-datos span */
+.juego-datos span {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 8px 13px;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.09);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,255,255,.14);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 25px;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .85rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .juego-contenido. Selector: .juego-contenido */
+.juego-contenido {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 760px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 38px auto 0;
+}
+
+/* APLICA A: elementos con la clase .juego-superior. Selector: .juego-superior */
+.juego-superior {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: space-between;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 20px;
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 25px;
+}
+
+/* APLICA A: elementos con la clase .juego-etiqueta. Selector: .juego-etiqueta */
+.juego-etiqueta {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 5px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #8FDDE2;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .72rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: 1.5px;
+}
+
+/* APLICA A: elementos con la clase .juego-superior. Selector: .juego-superior h2 */
+.juego-superior h2 {
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(1.6rem,4vw,2.3rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: reloj de cuenta regresiva. Selector: .temporizador */
+.temporizador {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 7px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 10px 16px;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,185,56,.13);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,185,56,.45);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 15px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #FFD27A;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.35rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: reloj de cuenta regresiva (selector combinado). Selector: .temporizador small */
+.temporizador small {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .7rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 700;
+}
+
+/* APLICA A: elementos con la clase .progreso-contenedor. Selector: .progreso-contenedor */
+.progreso-contenedor {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 22px;
+}
+
+/* APLICA A: elementos con la clase .progreso-textos. Selector: .progreso-textos */
+.progreso-textos {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: space-between;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 15px;
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 9px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C7D5E4;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .9rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .barra-progreso. Selector: .barra-progreso */
+.barra-progreso {
+    /* height: alto del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    height: 10px;
+    /* overflow: qué ocurre si el contenido excede el contenedor. */
+    overflow: hidden;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.12);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 20px;
+}
+
+/* APLICA A: elementos con la clase .progreso-relleno. Selector: .progreso-relleno */
+.progreso-relleno {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 10%;
+    /* height: alto del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    height: 100%;
+    /* background: fondo del elemento (color o imagen). */
+    background: linear-gradient(90deg,var(--turquesa),#70E0D7);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 20px;
+    /* transition: suavidad y duración de cambios visuales. */
+    transition: width .3s ease;
+}
+
+/* APLICA A: panel de la pregunta y respuesta. Selector: .tarjeta-pregunta */
+.tarjeta-pregunta {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: clamp(25px,5vw,45px);
+    /* background: fondo del elemento (color o imagen). */
+    background: #fff;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 25px;
+    /* box-shadow: sombra alrededor del elemento. */
+    box-shadow: 0 20px 55px rgba(0,0,0,.2);
+}
+
+/* APLICA A: elementos con la clase .pregunta-etiqueta. Selector: .pregunta-etiqueta */
+.pregunta-etiqueta {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #6D8297;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .72rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: 1.5px;
+}
+
+/* APLICA A: elementos con la clase .operacion-matematica. Selector: .operacion-matematica */
+.operacion-matematica {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 18px 0 25px;
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(3rem,9vw,5.5rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: 3px;
+}
+
+/* APLICA A: panel de la pregunta y respuesta (selector combinado). Selector: .tarjeta-pregunta label */
+.tarjeta-pregunta label {
+    /* align-self: alineación individual del elemento. */
+    align-self: flex-start;
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 8px;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: panel de la pregunta y respuesta (selector combinado). Selector: .tarjeta-pregunta input */
+.tarjeta-pregunta input {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 400px;
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 55px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 12px 16px;
+    /* text-align: alineación horizontal del texto. */
+    text-align: center;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* background: fondo del elemento (color o imagen). */
+    background: var(--gris-claro);
+    /* border: borde: grosor, estilo y color. */
+    border: 2px solid #DCE4EC;
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 13px;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.2rem;
+}
+
+/* APLICA A: panel de la pregunta y respuesta (selector combinado). Selector: .tarjeta-pregunta input:focus */
+.tarjeta-pregunta input:focus {
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: var(--turquesa);
+    /* outline: contorno exterior (útil para foco del teclado). */
+    outline: 0;
+    /* box-shadow: sombra alrededor del elemento. */
+    box-shadow: 0 0 0 3px rgba(39,183,197,.15);
+}
+
+/* APLICA A: elementos con la clase .retroalimentacion. Selector: .retroalimentacion */
+.retroalimentacion {
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 28px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 14px 0 10px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #61768A;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+    /* text-align: alineación horizontal del texto. */
+    text-align: center;
+}
+
+/* APLICA A: elementos con la clase .retroalimentacion.correcta. Selector: .retroalimentacion.correcta */
+.retroalimentacion.correcta {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #16845B;
+}
+
+/* APLICA A: elementos con la clase .retroalimentacion.incorrecta. Selector: .retroalimentacion.incorrecta */
+.retroalimentacion.incorrecta {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C65349;
+}
+
+/* APLICA A: panel de la pregunta y respuesta (selector combinado). Selector: .tarjeta-pregunta .boton-principal */
+.tarjeta-pregunta .boton-principal {
+    /* min-width: ancho mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-width: 240px;
+}
+
+/* APLICA A: elementos con la clase .juego-pie. Selector: .juego-pie */
+.juego-pie {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: space-between;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 15px;
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 22px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #AFC1D2;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .82rem;
+}
+
+/* APLICA A: elementos con la clase .juego-pie. Selector: .juego-pie button */
+.juego-pie button {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 7px 0;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #B8DCE7;
+    /* background: fondo del elemento (color o imagen). */
+    background: none;
+    /* border: borde: grosor, estilo y color. */
+    border: 0;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .panel-final-juego. Selector: .panel-final-juego */
+.panel-final-juego {
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 25px;
+    /* padding: relleno interior: espacio entre contenido y borde. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    padding: 28px;
+    /* text-align: alineación horizontal del texto. */
+    text-align: center;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* background: fondo del elemento (color o imagen). */
+    background: #fff;
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 22px;
+}
+
+/* APLICA A: elementos con la clase .panel-final-juego. Selector: .panel-final-juego h3 */
+.panel-final-juego h3 {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 8px 0;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.8rem;
+}
+
+/* APLICA A: elementos con la clase .panel-final-juego. Selector: .panel-final-juego p */
+.panel-final-juego p {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 18px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #5E6F82;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.6;
+}
+
+/* APLICA A: elementos con la clase .final-icono. Selector: .final-icono */
+.final-icono {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 3rem;
+}
+
+/* ===== ESTILOS DE PANTALLA: resultados.css (reglas originales) ===== */
+
+/* MATHKIDS - PANTALLA DE RESULTADOS */
+
+/* APLICA A: pantalla de resultados. Selector: .resultados */
+.resultados {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 22px 6% 45px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+    /* background: fondo del elemento (color o imagen). */
+    background: radial-gradient(circle at 50% 42%,rgba(75,128,166,.3),transparent 43%),linear-gradient(135deg,#07101d,#05090e);
+}
+
+/* APLICA A: elementos con la clase .resultados-contenido. Selector: .resultados-contenido */
+.resultados-contenido {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 760px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 25px auto 0;
+    /* text-align: alineación horizontal del texto. */
+    text-align: center;
+}
+
+/* APLICA A: elementos con la clase .resultados-contenido>.insignia. Selector: .resultados-contenido>.insignia */
+.resultados-contenido>.insignia {
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 12px;
+}
+
+/* APLICA A: elementos con la clase .resultado-ilustracion. Selector: .resultado-ilustracion */
+.resultado-ilustracion {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 3.8rem;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.2;
+}
+
+/* APLICA A: elementos con la clase .resultados-contenido. Selector: .resultados-contenido h2 */
+.resultados-contenido h2 {
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 8px;
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(2rem,5vw,3rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .resultados-descripcion. Selector: .resultados-descripcion */
+.resultados-descripcion {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 8px 0 12px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C7D5E4;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.6;
+}
+
+/* APLICA A: elementos con la clase .estrellas-resultados. Selector: .estrellas-resultados */
+.estrellas-resultados {
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 52px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 8px 0 18px;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 2.1rem;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: 7px;
+}
+
+/* APLICA A: grupo de métricas en resultados. Selector: .resumen-metricas */
+.resumen-metricas {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 14px;
+}
+
+/* APLICA A: elementos con la clase .metrica. Selector: .metrica */
+.metrica {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 4px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 18px 10px;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.08);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,255,255,.14);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 18px;
+}
+
+/* APLICA A: elementos con la clase .metrica-icono. Selector: .metrica-icono */
+.metrica-icono {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--amarillo);
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.35rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .metrica. Selector: .metrica strong */
+.metrica strong {
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(1.5rem,4vw,2.1rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .metrica>span. Selector: .metrica>span:last-child */
+.metrica>span:last-child {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C7D5E4;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .85rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 700;
+}
+
+/* APLICA A: elementos con la clase .detalle-record. Selector: .detalle-record */
+.detalle-record {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 12px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 18px auto;
+    /* padding: relleno interior: espacio entre contenido y borde. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    padding: 14px;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,185,56,.12);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,185,56,.3);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 15px;
+    /* text-align: alineación horizontal del texto. */
+    text-align: left;
+}
+
+/* APLICA A: elementos con la clase .detalle-record>span. Selector: .detalle-record>span */
+.detalle-record>span {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.8rem;
+}
+
+/* APLICA A: elementos con la clase .detalle-record. Selector: .detalle-record p */
+.detalle-record p {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #DCE7F0;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.5;
+}
+
+/* APLICA A: elementos con la clase .detalle-record. Selector: .detalle-record strong */
+.detalle-record strong {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #FFD27A;
+}
+
+/* APLICA A: elementos con la clase .datos-partida. Selector: .datos-partida */
+.datos-partida {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 10px;
+    /* flex-wrap: si los elementos flex pueden pasar a otra fila. */
+    flex-wrap: wrap;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 18px 0;
+}
+
+/* APLICA A: elementos con la clase .datos-partida. Selector: .datos-partida span */
+.datos-partida span {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 7px 13px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #BDEBF0;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(39,183,197,.12);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 20px;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .82rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+}
+
+/* APLICA A: elementos con la clase .acciones-resultados. Selector: .acciones-resultados */
+.acciones-resultados {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 10px;
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 22px;
+}
+
+/* APLICA A: elementos con la clase .acciones-resultados. Selector: .acciones-resultados .boton-principal */
+.acciones-resultados .boton-principal {
+    /* min-width: ancho mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-width: 260px;
+}
+
+/* APLICA A: elementos con la clase .acciones-resultados. Selector: .acciones-resultados .boton-secundario */
+.acciones-resultados .boton-secundario {
+    /* min-width: ancho mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-width: 220px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #E0EAF3;
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: rgba(255,255,255,.25);
+}
+
+/* APLICA A: elementos con la clase .acciones-resultados. Selector: .acciones-resultados .boton-secundario:hover */
+.acciones-resultados .boton-secundario:hover {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* background: fondo del elemento (color o imagen). */
+    background: #fff;
+}
+
+/* APLICA A: elementos con la clase .reconocimiento-resultados. Selector: .reconocimiento-resultados */
+.reconocimiento-resultados {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 12px auto 20px;
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 680px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #ffd166;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.15rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+    /* text-align: alineación horizontal del texto. */
+    text-align: center;
+}
+
+/* APLICA A: elementos con la clase .revision-resultados,.ranking-resultados. Selector: .revision-resultados,.ranking-resultados */
+.revision-resultados,.ranking-resultados {
+    /* width: ancho del elemento. */
+    width: min(100%, 760px);
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 22px auto;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 18px 20px;
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,255,255,.14);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 18px;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.06);
+    /* text-align: alineación horizontal del texto. */
+    text-align: left;
+}
+
+/* APLICA A: elementos con la clase .revision-resultados. Selector: .revision-resultados h3,.ranking-resultados h3 */
+.revision-resultados h3,.ranking-resultados h3 {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 0 0 12px;
+}
+
+/* APLICA A: elementos con la clase .revision-respuesta,.fila-ranking. Selector: .revision-respuesta,.fila-ranking */
+.revision-respuesta,.fila-ranking {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 7px 0;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 8px 10px;
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 9px;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.05);
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .95rem;
+}
+
+/* APLICA A: elementos con la clase .ayuda-ranking. Selector: .ayuda-ranking */
+.ayuda-ranking {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 0 0 10px;
+    /* opacity: transparencia (0 invisible, 1 opaco). 0 es transparente; 1 es completamente visible. */
+    opacity: .75;
+}
+
+/* ===== ESTILOS DE PANTALLA: historial.css (reglas originales) ===== */
+
+/* MATHKIDS - HISTORIAL DE PARTIDAS */
+
+/* APLICA A: pantalla del historial. Selector: .historial */
+.historial {
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 100vh;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 22px 6% 45px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+    /* background: fondo del elemento (color o imagen). */
+    background: radial-gradient(circle at 50% 35%,rgba(75,128,166,.28),transparent 44%),linear-gradient(135deg,#07101d,#05090e);
+}
+
+/* APLICA A: elementos con la clase .historial-contenido. Selector: .historial-contenido */
+.historial-contenido {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 1000px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 28px auto 0;
+}
+
+/* APLICA A: elementos con la clase .historial-titulo. Selector: .historial-titulo */
+.historial-titulo {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: space-between;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 20px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 6px 0 25px;
+}
+
+/* APLICA A: elementos con la clase .historial-titulo. Selector: .historial-titulo h2 */
+.historial-titulo h2 {
+    /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+    font-size: clamp(1.8rem,4vw,2.7rem);
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .historial-titulo. Selector: .historial-titulo p */
+.historial-titulo p {
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 7px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C7D5E4;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.6;
+}
+
+/* APLICA A: elementos con la clase .historial-total. Selector: .historial-total */
+.historial-total {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* flex-direction: dirección de los elementos flex. */
+    flex-direction: column;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: center;
+    /* min-width: ancho mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-width: 100px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 13px 18px;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(39,183,197,.12);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(39,183,197,.35);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 17px;
+}
+
+/* APLICA A: elementos con la clase .historial-total. Selector: .historial-total strong */
+.historial-total strong {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.8rem;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #75E5E9;
+}
+
+/* APLICA A: elementos con la clase .historial-total. Selector: .historial-total span */
+.historial-total span {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .78rem;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C7D5E4;
+}
+
+/* APLICA A: elementos con la clase .lista-historial. Selector: .lista-historial */
+.lista-historial {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 12px;
+}
+
+/* APLICA A: tarjeta de una partida en el historial. Selector: .partida-historial */
+.partida-historial {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+    grid-template-columns: 1.3fr 1fr 1fr .8fr;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 12px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 17px 20px;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.075);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,255,255,.14);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 17px;
+}
+
+/* APLICA A: elementos con la clase .partida-historial-principal. Selector: .partida-historial-principal */
+.partida-historial-principal {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 12px;
+    /* min-width: ancho mínimo. */
+    min-width: 0;
+}
+
+/* APLICA A: elementos con la clase .partida-historial-icono. Selector: .partida-historial-icono */
+.partida-historial-icono {
+    /* display: forma de presentación y distribución del elemento. */
+    display: grid;
+    /* place-items: alineación de elementos en ambos ejes. */
+    place-items: center;
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 44px;
+    /* height: alto del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    height: 44px;
+    /* flex: atajo de crecimiento/encogimiento/tamaño en flex. */
+    flex: none;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(39,183,197,.13);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 13px;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.45rem;
+}
+
+/* APLICA A: tarjeta de una partida en el historial (selector combinado). Selector: .partida-historial strong */
+.partida-historial strong {
+    /* display: forma de presentación y distribución del elemento. */
+    display: block;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #fff;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .96rem;
+}
+
+/* APLICA A: tarjeta de una partida en el historial (selector combinado). Selector: .partida-historial small */
+.partida-historial small {
+    /* display: forma de presentación y distribución del elemento. */
+    display: block;
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 4px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #AFC1D2;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .78rem;
+}
+
+/* APLICA A: elementos con la clase .partida-historial-dato. Selector: .partida-historial-dato */
+.partida-historial-dato {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #DCE7F0;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .86rem;
+}
+
+/* APLICA A: elementos con la clase .partida-historial-dato. Selector: .partida-historial-dato span */
+.partida-historial-dato span {
+    /* display: forma de presentación y distribución del elemento. */
+    display: block;
+    /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-bottom: 4px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #8FA9BE;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .72rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 800;
+    /* text-transform: transformación de mayúsculas/minúsculas. */
+    text-transform: uppercase;
+    /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    letter-spacing: .6px;
+}
+
+/* APLICA A: elementos con la clase .partida-historial-puntos. Selector: .partida-historial-puntos */
+.partida-historial-puntos {
+    /* text-align: alineación horizontal del texto. */
+    text-align: right;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #FFD27A;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.25rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+}
+
+/* APLICA A: elementos con la clase .partida-historial-puntos. Selector: .partida-historial-puntos small */
+.partida-historial-puntos small {
+    /* display: forma de presentación y distribución del elemento. */
+    display: block;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #AFC1D2;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: .72rem;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 700;
+}
+
+/* APLICA A: elementos con la clase .historial-vacio. Selector: .historial-vacio */
+.historial-vacio {
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 38px 22px;
+    /* text-align: alineación horizontal del texto. */
+    text-align: center;
+    /* background: fondo del elemento (color o imagen). */
+    background: rgba(255,255,255,.07);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid rgba(255,255,255,.14);
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 22px;
+}
+
+/* APLICA A: elementos con la clase .historial-vacio>span. Selector: .historial-vacio>span */
+.historial-vacio>span {
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 3rem;
+}
+
+/* APLICA A: elementos con la clase .historial-vacio. Selector: .historial-vacio h3 */
+.historial-vacio h3 {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 10px 0;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1.5rem;
+}
+
+/* APLICA A: elementos con la clase .historial-vacio. Selector: .historial-vacio p */
+.historial-vacio p {
+    /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    max-width: 480px;
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 0 auto 20px;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #C7D5E4;
+    /* line-height: altura de línea y separación vertical del texto. */
+    line-height: 1.6;
+}
+
+/* APLICA A: elementos con la clase .historial-acciones. Selector: .historial-acciones */
+.historial-acciones {
+    /* display: forma de presentación y distribución del elemento. */
+    display: flex;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 12px;
+    /* flex-wrap: si los elementos flex pueden pasar a otra fila. */
+    flex-wrap: wrap;
+    /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    margin-top: 25px;
+}
+
+/* APLICA A: elementos con la clase .historial-acciones. Selector: .historial-acciones .boton-secundario */
+.historial-acciones .boton-secundario {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: #E0EAF3;
+    /* border-color: color del borde. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    border-color: rgba(255,255,255,.25);
+}
+
+/* APLICA A: elementos con la clase .historial-acciones. Selector: .historial-acciones .boton-secundario:hover */
+.historial-acciones .boton-secundario:hover {
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* background: fondo del elemento (color o imagen). */
+    background: #fff;
+}
+
+
+/* =========================================================
+   MATHKIDS — DECORACIÓN ESPACIAL FLOTANTE
+   Estas reglas solo afectan la ilustración de bienvenida.
+   Los movimientos se hacen con CSS; no requieren JavaScript.
+   ========================================================= */
+
+/* Planeta pequeño adicional: ubicado abajo a la izquierda de la Tierra. */
+.planeta-secundario {
+    top: 68%;
+    left: 8%;
+    width: 9%;
+    aspect-ratio: 1;
+    background: linear-gradient(145deg, #54E0D1, #1684D8 72%);
+    border: 2px solid rgba(255,255,255,.25);
+    box-shadow: 0 0 22px rgba(39,183,197,.28);
+    animation: flotar-lateral 6.8s ease-in-out infinite;
+    animation-delay: .9s;
+}
+
+/* Planeta morado con anillo: se ubica en la parte superior izquierda. */
+.planeta-anillado {
+    top: 18%;
+    left: 9%;
+    width: 11%;
+    aspect-ratio: 1;
+    background: radial-gradient(circle at 30% 25%, #C8A4FF, #8055D9 68%, #4B2B9B);
+    border: 2px solid rgba(255,255,255,.22);
+    box-shadow: 0 0 20px rgba(151,102,255,.25);
+    animation: flotar 6.2s ease-in-out infinite;
+    animation-delay: .35s;
+}
+
+/* Anillo del planeta morado. ::after crea un adorno sin agregar otro HTML. */
+.planeta-anillado::after {
+    content: "";
+    position: absolute;
+    width: 145%;
+    height: 35%;
+    left: -22%;
+    top: 32%;
+    border: 2px solid rgba(224,208,255,.8);
+    border-radius: 50%;
+    transform: rotate(-25deg);
+}
+
+/* La estrella base titila; cada estrella tiene un retraso distinto. */
+.estrella {
+    animation: titilar 3.2s ease-in-out infinite;
+    transform-origin: center;
+}
+
+.estrella-dos {
+    animation-delay: .8s;
+}
+
+.estrella-tres {
+    animation-delay: 1.5s;
+}
+
+/* Estrellas nuevas: posiciones y tamaños dentro del escenario espacial. */
+.estrella-cuatro {
+    top: 32%;
+    right: 15%;
+    font-size: 1.3rem;
+    animation-delay: 1.1s;
+}
+
+.estrella-cinco {
+    bottom: 22%;
+    right: 22%;
+    color: #75E5E9;
+    font-size: 1.8rem;
+    animation-delay: 2s;
+}
+
+/* El cohete sube y baja y cambia ligeramente su inclinación. */
+.astronauta {
+    animation: flotar-cohete 4.8s ease-in-out infinite;
+}
+
+/* Las órbitas respiran con un cambio leve de luminosidad. */
+.orbita {
+    animation: brillo-orbita 7s ease-in-out infinite alternate;
+}
+
+.orbita-interna {
+    animation-delay: 1.2s;
+}
+
+/* Animación lateral: movimiento suave, diferente al de la Tierra. */
+@keyframes flotar-lateral {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+    50% {
+        transform: translate(8px, -13px);
+    }
+}
+
+/* Titilar: la estrella se vuelve tenue y vuelve a brillar. */
+@keyframes titilar {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: .45;
+        transform: scale(.82);
+    }
+}
+
+/* Movimiento del cohete: conserva su posición y rota solo unos grados. */
+@keyframes flotar-cohete {
+    0%, 100% {
+        transform: translateY(0) rotate(-15deg);
+    }
+    50% {
+        transform: translateY(-12px) rotate(-10deg);
+    }
+}
+
+/* Brillo de las órbitas: cambia su transparencia, no su ubicación. */
+@keyframes brillo-orbita {
+    from {
+        opacity: .45;
+        border-color: rgba(255,255,255,.18);
+    }
+    to {
+        opacity: .9;
+        border-color: rgba(117,229,233,.42);
+    }
+}

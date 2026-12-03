@@ -1,0 +1,577 @@
+/* ===== MEDIA QUERIES ORIGINALES DE estilos.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:600px). */
+@media (max-width:600px) {
+    /* APLICA A: botones principales, como «Comenzar», «Continuar» o «Iniciar juego». Selector: .boton-principal */
+    .boton-principal {
+        /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        width: 100%;
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 15px 20px;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE estilos.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (prefers-reduced-motion:reduce). */
+@media (prefers-reduced-motion:reduce) {
+    /* APLICA A: elementos seleccionados por: *,*::before,*::after. Selector: *,*::before,*::after */
+    *,*::before,*::after {
+        /* animation-duration: duración de cada ciclo de animación. */
+        animation-duration: .01ms !important;
+        /* animation-iteration-count: cantidad de repeticiones. */
+        animation-iteration-count: 1 !important;
+        /* scroll-behavior: comportamiento del desplazamiento. */
+        scroll-behavior: auto !important;
+        /* transition-duration: duración de la transición. */
+        transition-duration: .01ms !important;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE componentes.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:520px). */
+@media (max-width:520px) {
+    /* APLICA A: logotipo/texto de marca MathKids. Selector: .marca */
+    .marca {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 1.35rem;
+        /* letter-spacing: espacio entre letras. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        letter-spacing: 1.5px;
+    }
+
+    /* APLICA A: encabezado del mapa. Selector: .mapa-encabezado */
+    .mapa-encabezado {
+        /* flex-wrap: si los elementos flex pueden pasar a otra fila. */
+        flex-wrap: wrap;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE bienvenida.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:850px). */
+@media (max-width:850px) {
+    /* APLICA A: bloque principal de texto e ilustración de bienvenida. Selector: .contenido-bienvenida */
+    .contenido-bienvenida {
+        /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+        grid-template-columns: 1fr .8fr;
+        /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        gap: 20px;
+    }
+
+    /* APLICA A: elementos con la clase .ilustracion-bienvenida. Selector: .ilustracion-bienvenida */
+    .ilustracion-bienvenida {
+        /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        max-width: 350px;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE bienvenida.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:600px). */
+@media (max-width:600px) {
+    /* APLICA A: pantalla de bienvenida. Selector: .bienvenida */
+    .bienvenida {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 22px 6% 18px;
+    }
+
+    /* APLICA A: elementos con la clase .encabezado. Selector: .encabezado */
+    .encabezado {
+        /* align-items: alineación transversal de elementos flex/grid. */
+        align-items: flex-start;
+    }
+
+    /* APLICA A: logotipo/texto de marca MathKids. Selector: .marca */
+    .marca {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 1.4rem;
+    }
+
+    /* APLICA A: elementos con la clase .etiqueta-espacial. Selector: .etiqueta-espacial */
+    .etiqueta-espacial {
+        /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        max-width: 120px;
+        /* text-align: alineación horizontal del texto. */
+        text-align: right;
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .65rem;
+    }
+
+    /* APLICA A: bloque principal de texto e ilustración de bienvenida. Selector: .contenido-bienvenida */
+    .contenido-bienvenida {
+        /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+        grid-template-columns: 1fr;
+        /* text-align: alineación horizontal del texto. */
+        text-align: center;
+        /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        gap: 25px;
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 35px 0;
+    }
+
+    /* APLICA A: elementos con la clase .texto-bienvenida. Selector: .texto-bienvenida */
+    .texto-bienvenida {
+        /* margin: margen exterior: separación con otros elementos. */
+        margin: auto;
+    }
+
+    /* APLICA A: elementos con la clase .texto-bienvenida. Selector: .texto-bienvenida h1 */
+    .texto-bienvenida h1 {
+        /* font-size: tamaño del texto. Aumenta para texto más grande; reduce para texto más pequeño. */
+        font-size: clamp(2.2rem,10vw,3.2rem);
+    }
+
+    /* APLICA A: elementos con la clase .descripcion. Selector: .descripcion */
+    .descripcion {
+        /* margin-left: margen exterior izquierdo. */
+        margin-left: auto;
+        /* margin-right: margen exterior derecho. */
+        margin-right: auto;
+    }
+
+    /* APLICA A: elementos con la clase .ilustracion-bienvenida. Selector: .ilustracion-bienvenida */
+    .ilustracion-bienvenida {
+        /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        max-width: 280px;
+        /* grid-row: fila que ocupa el elemento. */
+        grid-row: 1;
+    }
+
+    /* APLICA A: pie de página. Selector: .pie-pagina */
+    .pie-pagina {
+        /* flex-direction: dirección de los elementos flex. */
+        flex-direction: column;
+        /* align-items: alineación transversal de elementos flex/grid. */
+        align-items: center;
+        /* text-align: alineación horizontal del texto. */
+        text-align: center;
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .75rem;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE registro.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:480px). */
+@media (max-width:480px) {
+    /* APLICA A: fondo y distribución de pantalla de registro. Selector: .registro */
+    .registro {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 20px 4%;
+    }
+
+    /* APLICA A: panel blanco del formulario de registro. Selector: .registro-contenido */
+    .registro-contenido {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 25px 20px;
+    }
+
+    /* APLICA A: cuadrícula de tarjetas de personajes. Selector: .personajes */
+    .personajes {
+        /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        gap: 7px;
+    }
+
+    /* APLICA A: tarjetas para elegir avatar. Selector: .tarjeta-personaje */
+    .tarjeta-personaje {
+        /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        min-height: 112px;
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 10px 5px;
+    }
+
+    /* APLICA A: emoji/icono del personaje. Selector: .personaje-icono */
+    .personaje-icono {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 2.2rem;
+    }
+
+    /* APLICA A: elementos con la clase .personaje-nombre. Selector: .personaje-nombre */
+    .personaje-nombre {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .78rem;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE mapa.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:900px). */
+@media (max-width:900px) {
+    /* APLICA A: cuadrícula de tarjetas de planetas. Selector: .planetas-grid */
+    .planetas-grid {
+        /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    /* APLICA A: elementos con la clase .mapa-contenido. Selector: .mapa-contenido */
+    .mapa-contenido {
+        /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        margin-top: 40px;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE mapa.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:520px). */
+@media (max-width:520px) {
+    /* APLICA A: pantalla de selección de operación. Selector: .mapa */
+    .mapa {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 20px 5% 35px;
+    }
+
+    /* APLICA A: encabezado del mapa (selector combinado). Selector: .mapa-encabezado .marca */
+    .mapa-encabezado .marca {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 1.35rem;
+    }
+
+    /* APLICA A: caja con nombre/avatar del jugador. Selector: .datos-explorador */
+    .datos-explorador {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 7px 11px;
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .85rem;
+    }
+
+    /* APLICA A: elementos con la clase .mapa-contenido. Selector: .mapa-contenido */
+    .mapa-contenido {
+        /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        margin-top: 32px;
+    }
+
+    /* APLICA A: elementos con la clase .mapa-descripcion. Selector: .mapa-descripcion */
+    .mapa-descripcion {
+        /* margin-bottom: margen exterior inferior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        margin-bottom: 25px;
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .95rem;
+    }
+
+    /* APLICA A: cuadrícula de tarjetas de planetas. Selector: .planetas-grid */
+    .planetas-grid {
+        /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        gap: 11px;
+    }
+
+    /* APLICA A: tarjetas de operaciones/planetas en el mapa. Selector: .tarjeta-planeta */
+    .tarjeta-planeta {
+        /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        min-height: 205px;
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 17px 8px;
+        /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        gap: 8px;
+        /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        border-radius: 17px;
+    }
+
+    /* APLICA A: ilustración del planeta en la tarjeta. Selector: .planeta-ilustracion */
+    .planeta-ilustracion {
+        /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        width: 86px;
+        /* height: alto del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        height: 86px;
+    }
+
+    /* APLICA A: elementos con la clase .planeta-titulo. Selector: .planeta-titulo */
+    .planeta-titulo {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .9rem;
+    }
+
+    /* APLICA A: elementos con la clase .planeta-detalle. Selector: .planeta-detalle */
+    .planeta-detalle {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .75rem;
+    }
+
+    /* APLICA A: elementos con la clase .mapa-accion. Selector: .mapa-accion .boton-principal */
+    .mapa-accion .boton-principal {
+        /* min-width: ancho mínimo. */
+        min-width: 0;
+        /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        width: 100%;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE mapa.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:520px). */
+@media (max-width:520px) {
+    /* APLICA A: elementos con la clase .mapa-encabezado-acciones. Selector: .mapa-encabezado-acciones */
+    .mapa-encabezado-acciones {
+        /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        gap: 7px;
+        /* flex-wrap: si los elementos flex pueden pasar a otra fila. */
+        flex-wrap: wrap;
+    }
+
+    /* APLICA A: elementos con la clase .boton-inicio-mapa. Selector: .boton-inicio-mapa */
+    .boton-inicio-mapa {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 8px 10px;
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .72rem;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE mapa.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (prefers-reduced-motion:reduce). */
+@media (prefers-reduced-motion:reduce) {
+    /* APLICA A: ilustración del planeta en la tarjeta. Selector: .planeta-ilustracion */
+    .planeta-ilustracion {
+        /* animation: atajo para animación, duración y repetición. */
+        animation: none;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE dificultad.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:700px). */
+@media (max-width:700px) {
+    /* APLICA A: cuadrícula de tarjetas de dificultad. Selector: .niveles-grid */
+    .niveles-grid {
+        /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+        grid-template-columns: 1fr;
+        /* max-width: ancho máximo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        max-width: 440px;
+        /* margin: margen exterior: separación con otros elementos. */
+        margin: auto;
+    }
+
+    /* APLICA A: tarjetas de dificultad. Selector: .tarjeta-nivel */
+    .tarjeta-nivel {
+        /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        min-height: 155px;
+    }
+
+    /* APLICA A: elementos con la clase .nivel-icono. Selector: .nivel-icono */
+    .nivel-icono {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 2.7rem;
+    }
+
+    /* APLICA A: elementos con la clase .dificultad-contenido. Selector: .dificultad-contenido */
+    .dificultad-contenido {
+        /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        margin-top: 20px;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE dificultad.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:480px). */
+@media (max-width:480px) {
+    /* APLICA A: pantalla de selección de nivel. Selector: .dificultad */
+    .dificultad {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 20px 5% 35px;
+    }
+
+    /* APLICA A: elementos con la clase .planeta-seleccionado>span. Selector: .planeta-seleccionado>span */
+    .planeta-seleccionado>span {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 2.8rem;
+    }
+
+    /* APLICA A: elementos con la clase .dificultad-accion. Selector: .dificultad-accion .boton-principal */
+    .dificultad-accion .boton-principal {
+        /* min-width: ancho mínimo. */
+        min-width: 0;
+        /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        width: 100%;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE juego.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:520px). */
+@media (max-width:520px) {
+    /* APLICA A: pantalla del juego. Selector: .juego */
+    .juego {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 18px 5% 25px;
+    }
+
+    /* APLICA A: elementos con la clase .juego-encabezado. Selector: .juego-encabezado .marca */
+    .juego-encabezado .marca {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 1.35rem;
+    }
+
+    /* APLICA A: elementos con la clase .juego-datos. Selector: .juego-datos span */
+    .juego-datos span {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .75rem;
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 7px 10px;
+    }
+
+    /* APLICA A: elementos con la clase .juego-contenido. Selector: .juego-contenido */
+    .juego-contenido {
+        /* margin-top: margen exterior superior. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        margin-top: 28px;
+    }
+
+    /* APLICA A: elementos con la clase .juego-superior. Selector: .juego-superior */
+    .juego-superior {
+        /* align-items: alineación transversal de elementos flex/grid. */
+        align-items: flex-start;
+    }
+
+    /* APLICA A: reloj de cuenta regresiva. Selector: .temporizador */
+    .temporizador {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 8px 10px;
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 1.1rem;
+    }
+
+    /* APLICA A: elementos con la clase .juego-pie. Selector: .juego-pie */
+    .juego-pie {
+        /* flex-direction: dirección de los elementos flex. */
+        flex-direction: column;
+        /* text-align: alineación horizontal del texto. */
+        text-align: center;
+    }
+
+    /* APLICA A: panel de la pregunta y respuesta (selector combinado). Selector: .tarjeta-pregunta .boton-principal */
+    .tarjeta-pregunta .boton-principal {
+        /* min-width: ancho mínimo. */
+        min-width: 0;
+        /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        width: 100%;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE resultados.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:520px). */
+@media (max-width:520px) {
+    /* APLICA A: pantalla de resultados. Selector: .resultados */
+    .resultados {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 18px 5% 30px;
+    }
+
+    /* APLICA A: grupo de métricas en resultados. Selector: .resumen-metricas */
+    .resumen-metricas {
+        /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        gap: 8px;
+    }
+
+    /* APLICA A: elementos con la clase .metrica. Selector: .metrica */
+    .metrica {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 14px 5px;
+    }
+
+    /* APLICA A: elementos con la clase .metrica>span. Selector: .metrica>span:last-child */
+    .metrica>span:last-child {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .75rem;
+    }
+
+    /* APLICA A: elementos con la clase .estrellas-resultados. Selector: .estrellas-resultados */
+    .estrellas-resultados {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 1.8rem;
+    }
+
+    /* APLICA A: elementos con la clase .acciones-resultados. Selector: .acciones-resultados .boton-principal,.acciones-resultados .boton-secundario */
+    .acciones-resultados .boton-principal,.acciones-resultados .boton-secundario {
+        /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        width: 100%;
+        /* min-width: ancho mínimo. */
+        min-width: 0;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE historial.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:700px). */
+@media (max-width:700px) {
+    /* APLICA A: tarjeta de una partida en el historial. Selector: .partida-historial */
+    .partida-historial {
+        /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+        grid-template-columns: 1fr 1fr;
+        /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        gap: 13px;
+    }
+
+    /* APLICA A: elementos con la clase .partida-historial-puntos. Selector: .partida-historial-puntos */
+    .partida-historial-puntos {
+        /* text-align: alineación horizontal del texto. */
+        text-align: left;
+    }
+
+    /* APLICA A: elementos con la clase .historial-titulo. Selector: .historial-titulo */
+    .historial-titulo {
+        /* align-items: alineación transversal de elementos flex/grid. */
+        align-items: flex-start;
+    }
+}
+
+/* ===== MEDIA QUERIES ORIGINALES DE historial.css ===== */
+
+/* RESPONSIVE: estas reglas se aplican cuando se cumple: (max-width:480px). */
+@media (max-width:480px) {
+    /* APLICA A: pantalla del historial. Selector: .historial */
+    .historial {
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 18px 5% 30px;
+    }
+
+    /* APLICA A: elementos con la clase .historial-titulo. Selector: .historial-titulo */
+    .historial-titulo {
+        /* flex-direction: dirección de los elementos flex. */
+        flex-direction: column;
+    }
+
+    /* APLICA A: elementos con la clase .historial-total. Selector: .historial-total */
+    .historial-total {
+        /* flex-direction: dirección de los elementos flex. */
+        flex-direction: row;
+        /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        gap: 8px;
+        /* min-width: ancho mínimo. */
+        min-width: 0;
+        /* padding: relleno interior: espacio entre contenido y borde. */
+        padding: 8px 14px;
+    }
+
+    /* APLICA A: elementos con la clase .historial-total. Selector: .historial-total strong */
+    .historial-total strong {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: 1.2rem;
+    }
+
+    /* APLICA A: tarjeta de una partida en el historial. Selector: .partida-historial */
+    .partida-historial {
+        /* padding: relleno interior: espacio entre contenido y borde. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        padding: 14px;
+        /* grid-template-columns: cantidad y ancho de columnas de la cuadrícula. */
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* APLICA A: elementos con la clase .partida-historial-dato. Selector: .partida-historial-dato */
+    .partida-historial-dato {
+        /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        font-size: .8rem;
+    }
+
+    /* APLICA A: elementos con la clase .historial-acciones. Selector: .historial-acciones */
+    .historial-acciones {
+        /* flex-direction: dirección de los elementos flex. */
+        flex-direction: column;
+    }
+
+    /* APLICA A: elementos con la clase .historial-acciones. Selector: .historial-acciones button */
+    .historial-acciones button {
+        /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+        width: 100%;
+    }
+}

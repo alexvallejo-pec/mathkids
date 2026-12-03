@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathKids | Dificultad</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/componentes.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <!-- Pantalla de dificultad -->
+    <section class="pantalla dificultad" id="pantalla-dificultad">
+        <!-- Encabezado -->
+        <header class="mapa-encabezado">
+            <a href="index.html" aria-label="MathKids, inicio" class="marca">
+                <span class="marca-icono">✦</span> MATHKIDS
+            </a>
+
+            <div class="mapa-encabezado-acciones">
+                <button class="boton-inicio-mapa" id="btn-dificultad-inicio" type="button">
+                    ← Volver al inicio
+                </button>
+
+                <div class="datos-explorador">
+                    <span class="avatar-mapa" id="avatar-dificultad" aria-hidden="true">👨‍🚀</span>
+                    <span id="nombre-dificultad">Explorador</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Contenido principal -->
+        <main class="dificultad-contenido">
+            <button class="enlace-volver" id="btn-volver-mapa" type="button">
+                ← Volver al mapa
+            </button>
+
+            <span class="insignia">PREPARA TU DESAFÍO</span>
+
+            <!-- Planeta seleccionado -->
+            <div class="planeta-seleccionado">
+                <span id="icono-planeta-dificultad" aria-hidden="true">🪐</span>
+                <div>
+                    <p>DESTINO SELECCIONADO</p>
+                    <h2 id="titulo-planeta-dificultad">Planeta Suma</h2>
+                </div>
+            </div>
+
+            <!-- Opciones de dificultad -->
+            <h3>¿Qué nivel de desafío eliges?</h3>
+            <p class="dificultad-descripcion">
+                Selecciona la dificultad que mejor se adapte a tu aventura.
+            </p>
+
+            <div class="niveles-grid">
+                <button class="tarjeta-nivel nivel-facil seleccionado" data-nivel="facil" aria-pressed="true" type="button">
+                    <span class="nivel-icono" aria-hidden="true">🌟</span>
+                    <span class="nivel-nombre">Fácil</span>
+                    <span class="nivel-detalle">¡Vamos paso a paso!</span>
+                    <span class="nivel-rango">Números pequeños</span>
+                </button>
+
+                <button class="tarjeta-nivel nivel-intermedio" data-nivel="intermedio" aria-pressed="false" type="button">
+                    <span class="nivel-icono" aria-hidden="true">🚀</span>
+                    <span class="nivel-nombre">Intermedio</span>
+                    <span class="nivel-detalle">¡Un reto mayor!</span>
+                    <span class="nivel-rango">Números medianos</span>
+                </button>
+
+                <button class="tarjeta-nivel nivel-avanzado" data-nivel="avanzado" aria-pressed="false" type="button">
+                    <span class="nivel-icono" aria-hidden="true">🏆</span>
+                    <span class="nivel-nombre">Avanzado</span>
+                    <span class="nivel-detalle">¡Desafía tu mente!</span>
+                    <span class="nivel-rango">Números grandes</span>
+                </button>
+            </div>
+
+            <!-- Botón de inicio -->
+            <div class="dificultad-accion">
+                <p id="mensaje-dificultad" aria-live="polite">
+                    Has elegido el nivel Fácil.
+                </p>
+
+                <button class="boton-principal" id="btn-iniciar-juego" type="button">
+                    Comenzar desafío <span aria-hidden="true">➜</span>
+                </button>
+            </div>
+        </main>
+    </section>
+
+    <!-- JavaScript -->
+    <script src="js/navegacion.js" defer></script>
+    <script src="js/jugadores.js" defer></script>
+<script src="js/interfaz-explorador.js" defer></script>
+    <script src="js/repositorio.js" defer></script>
+    <script src="js/configuracion-niveles.js" defer></script>
+    <script src="js/selector-tarjetas.js" defer></script>
+    <script src="js/dificultad.js" defer></script>
+
+</body>
+</html>

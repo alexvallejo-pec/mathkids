@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathKids | Juego</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/componentes.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Pantalla del juego -->
+    <section class="pantalla juego" id="pantalla-juego">
+
+        <!-- Encabezado -->
+        <header class="juego-encabezado">
+            <a href="index.html" aria-label="MathKids, inicio" class="marca">
+                <span class="marca-icono">✦</span> MATHKIDS
+            </a>
+
+            <div class="juego-datos">
+                <span id="jugador-juego">👨‍🚀 Explorador</span>
+                <span id="nivel-juego">Nivel fácil</span>
+            </div>
+        </header>
+
+        <!-- Contenido principal del juego -->
+        <main class="juego-contenido">
+
+            <!-- Información de la misión y temporizador -->
+            <div class="juego-superior">
+                <div>
+                    <p class="juego-etiqueta">MISIÓN MATEMÁTICA</p>
+                    <h2 id="operacion-juego">Planeta Suma</h2>
+                </div>
+
+                <div class="temporizador">
+                    <span aria-hidden="true">⏱</span>
+                    <span id="tiempo-restante">60</span>
+                    <small>segundos</small>
+                </div>
+            </div>
+
+            <!-- Progreso y puntuación -->
+            <div class="progreso-contenedor">
+                <div class="progreso-textos">
+                    <span id="contador-pregunta">Pregunta 1 de 10</span>
+                    <span id="puntuacion-juego">Puntos: 0</span>
+                </div>
+
+                <div class="barra-progreso">
+                    <div class="progreso-relleno" id="progreso-juego"></div>
+                </div>
+            </div>
+
+            <!-- Tarjeta de la pregunta -->
+            <div class="tarjeta-pregunta">
+                <span class="pregunta-etiqueta">RESUELVE LA OPERACIÓN</span>
+
+                <div class="operacion-matematica" id="operacion-matematica">
+                    4 + 3 = ?
+                </div>
+
+                <label for="respuesta-jugador">Tu respuesta</label>
+
+                <input
+                    type="number"
+                    id="respuesta-jugador"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    placeholder="Escribe el resultado"
+                >
+
+                <p class="retroalimentacion" id="retroalimentacion" aria-live="polite">
+                    ¡Tú puedes, explorador!
+                </p>
+
+                <button class="boton-principal" id="btn-comprobar" type="button">
+                    Comprobar respuesta
+                    <span aria-hidden="true">➜</span>
+                </button>
+            </div>
+
+            <!-- Pie del juego -->
+            <div class="juego-pie">
+                <span>Responde las 10 preguntas antes de que termine el tiempo.</span>
+
+                <button id="btn-salir-juego" type="button">
+                    Salir al mapa
+                </button>
+            </div>
+
+            <!-- Panel final de la misión -->
+            <section class="panel-final-juego" id="panel-final-juego" aria-live="polite" hidden>
+                <span class="final-icono">🌟</span>
+
+                <h3 id="titulo-final-juego">¡Misión completada!</h3>
+
+                <p id="resumen-final-juego"></p>
+
+                <button class="boton-principal" id="btn-volver-mapa-final" type="button">
+                    Volver al mapa
+                </button>
+            </section>
+
+        </main>
+    </section>
+
+    <!-- JavaScript -->
+    <script src="js/navegacion.js" defer></script>
+    <script src="js/jugadores.js" defer></script>
+    <script src="js/repositorio.js" defer></script>
+    <script src="js/configuracion-niveles.js" defer></script>
+    <script src="js/juego.js" defer></script>
+
+</body>
+</html>

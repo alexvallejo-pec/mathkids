@@ -1,0 +1,184 @@
+/* MATHKIDS - ESTILOS GENERALES */
+
+/* APLICA A: variables globales disponibles en todo el CSS. Selector: :root */
+:root {
+    /* --azul-espacial: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--azul-espacial). El color/valor escrito después de los dos puntos es el tono aplicado. */
+    --azul-espacial: #142B4A;
+    /* --azul-secundario: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--azul-secundario). El color/valor escrito después de los dos puntos es el tono aplicado. */
+    --azul-secundario: #203E60;
+    /* --turquesa: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--turquesa). El color/valor escrito después de los dos puntos es el tono aplicado. */
+    --turquesa: #27B7C5;
+    /* --amarillo: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--amarillo). El color/valor escrito después de los dos puntos es el tono aplicado. */
+    --amarillo: #FFB938;
+    /* --coral: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--coral). El color/valor escrito después de los dos puntos es el tono aplicado. */
+    --coral: #FF766C;
+    /* --blanco: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--blanco). El color/valor escrito después de los dos puntos es el tono aplicado. */
+    --blanco: #FFF;
+    /* --gris-claro: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--gris-claro). El color/valor escrito después de los dos puntos es el tono aplicado. */
+    --gris-claro: #F3F5F9;
+    /* --fuente-principal: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--fuente-principal). */
+    --fuente-principal: "Nunito",sans-serif;
+    /* --radio-tarjeta: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--radio-tarjeta). Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    --radio-tarjeta: 24px;
+    /* --transicion: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--transicion). */
+    --transicion: .3s ease;
+    /* --fondo-tarjeta: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--fondo-tarjeta). */
+    --fondo-tarjeta: rgba(255,255,255,.07);
+    /* --borde-tarjeta: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--borde-tarjeta). */
+    --borde-tarjeta: rgba(255,255,255,.14);
+    /* --sombra-tarjeta: variable CSS reutilizable; cambiar este valor modifica todos los lugares que usan var(--sombra-tarjeta). */
+    --sombra-tarjeta: 0 15px 35px rgba(0,0,0,.15);
+}
+
+/* APLICA A: todos los elementos HTML. Selector: * */
+* {
+    /* margin: margen exterior: separación con otros elementos. */
+    margin: 0;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 0;
+    /* box-sizing: cómo se calcula el ancho/alto incluyendo padding y borde. */
+    box-sizing: border-box;
+}
+
+/* APLICA A: elementos seleccionados por: html. Selector: html */
+html {
+    /* scroll-behavior: comportamiento del desplazamiento. */
+    scroll-behavior: smooth;
+}
+
+/* APLICA A: toda la página (fondo, texto y altura mínima). Selector: body */
+body {
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 100vh;
+    /* font-family: tipo de letra. */
+    font-family: var(--fuente-principal);
+    /* background: fondo del elemento (color o imagen). */
+    background: var(--azul-espacial);
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--blanco);
+}
+
+/* APLICA A: enlaces. Selector: a */
+a {
+    /* transition: suavidad y duración de cambios visuales. */
+    transition: color var(--transicion);
+}
+
+/* APLICA A: elementos button (botones HTML). Selector: button,input */
+button,input {
+    /* font: atajo para tipo, tamaño y otras propiedades de fuente. */
+    font: inherit;
+}
+
+/* APLICA A: elementos button (botones HTML). Selector: button */
+button {
+    /* cursor: forma del cursor del mouse. */
+    cursor: pointer;
+}
+
+/* APLICA A: elementos button (botones HTML). Selector: button:focus-visible,input:focus-visible,a:focus-visible */
+button:focus-visible,input:focus-visible,a:focus-visible {
+    /* outline: contorno exterior (útil para foco del teclado). */
+    outline: 3px solid var(--amarillo);
+    /* outline-offset: separación del contorno respecto al elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    outline-offset: 4px;
+}
+
+/* APLICA A: elementos seleccionados por: [hidden]. Selector: [hidden] */
+[hidden] {
+    /* display: forma de presentación y distribución del elemento. */
+    display: none !important;
+}
+
+/* APLICA A: elementos con la clase .contenedor-principal,.pantalla. Selector: .contenedor-principal,.pantalla */
+.contenedor-principal,.pantalla {
+    /* width: ancho del elemento. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    width: 100%;
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 100vh;
+}
+
+/* APLICA A: botones principales, como «Comenzar», «Continuar» o «Iniciar juego». Selector: .boton-principal */
+.boton-principal {
+    /* display: forma de presentación y distribución del elemento. */
+    display: inline-flex;
+    /* align-items: alineación transversal de elementos flex/grid. */
+    align-items: center;
+    /* justify-content: distribución/alineación en el eje principal. */
+    justify-content: center;
+    /* gap: separación entre elementos de flex/grid. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    gap: 15px;
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 48px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 15px 28px;
+    /* background: fondo del elemento (color o imagen). */
+    background: var(--amarillo);
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* border: borde: grosor, estilo y color. */
+    border: 0;
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 14px;
+    /* font-weight: grosor/negrita del texto. */
+    font-weight: 900;
+    /* font-size: tamaño del texto. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    font-size: 1rem;
+    /* box-shadow: sombra alrededor del elemento. */
+    box-shadow: 0 8px 20px rgba(255,185,56,.12);
+    /* transition: suavidad y duración de cambios visuales. */
+    transition: transform var(--transicion),background var(--transicion),box-shadow var(--transicion);
+}
+
+/* APLICA A: elementos con la clase .boton-principal. Selector: .boton-principal:hover */
+.boton-principal:hover {
+    /* background: fondo del elemento (color o imagen). */
+    background: #FFD06F;
+    /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+    transform: translateY(-3px);
+    /* box-shadow: sombra alrededor del elemento. */
+    box-shadow: 0 12px 26px rgba(255,185,56,.2);
+}
+
+/* APLICA A: botones secundarios, como regresar o volver. Selector: .boton-secundario */
+.boton-secundario {
+    /* min-height: alto mínimo. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    min-height: 44px;
+    /* padding: relleno interior: espacio entre contenido y borde. */
+    padding: 12px 20px;
+    /* background: fondo del elemento (color o imagen). */
+    background: transparent;
+    /* color: color del texto/icono. El color/valor escrito después de los dos puntos es el tono aplicado. */
+    color: var(--azul-espacial);
+    /* border: borde: grosor, estilo y color. */
+    border: 1px solid #D8E0E9;
+    /* border-radius: redondeo de las esquinas. Aumentar el número suele aumentar esta medida; reducirlo la disminuye. */
+    border-radius: 12px;
+    /* transition: suavidad y duración de cambios visuales. */
+    transition: transform var(--transicion),background var(--transicion),color var(--transicion);
+}
+
+/* APLICA A: elementos con la clase .boton-secundario. Selector: .boton-secundario:hover */
+.boton-secundario:hover {
+    /* background: fondo del elemento (color o imagen). */
+    background: var(--gris-claro);
+    /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+    transform: translateY(-2px);
+}
+
+/* Animación flotante compartida, aprendida en clase */
+
+/* ANIMACIÓN: flotar. Cada porcentaje indica un estado de la animación. */
+@keyframes flotar {
+    /* APLICA A: elementos seleccionados por: 0%,100%. Selector: 0%,100% */
+    0%,100% {
+        /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+        transform: translateY(0);
+    }
+
+    /* APLICA A: elementos seleccionados por: 50%. Selector: 50% */
+    50% {
+        /* transform: transformación: movimiento, escala o rotación. En translateY, negativo mueve hacia arriba y positivo hacia abajo; rotate cambia el ángulo. */
+        transform: translateY(-15px);
+    }
+}

@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MathKids | Mapa de planetas</title>
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/componentes.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Pantalla del mapa de planetas -->
+    <section class="pantalla mapa" id="pantalla-mapa">
+
+        <!-- Encabezado -->
+        <header class="mapa-encabezado">
+            <a aria-label="MathKids, inicio" class="marca" href="index.html">
+                <span class="marca-icono">✦</span> MATHKIDS
+            </a>
+
+            <div class="mapa-encabezado-acciones">
+                <button class="boton-inicio-mapa" id="btn-mapa-inicio" type="button">
+                    ← Volver al inicio
+                </button>
+
+                <div class="datos-explorador">
+                    <span aria-hidden="true" class="avatar-mapa" id="avatar-mapa">👨‍🚀</span>
+                    <span id="nombre-mapa">Explorador</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Contenido principal -->
+        <div class="mapa-contenido">
+
+            <span class="insignia">SELECCIONA TU DESTINO</span>
+
+            <h2>¡Elige un planeta para explorar!</h2>
+
+            <p class="mapa-descripcion">
+                Cada planeta esconde desafíos matemáticos. ¿Cuál visitarás primero?
+            </p>
+
+            <!-- Selección de planetas -->
+            <div class="planetas-grid">
+
+                <button aria-pressed="true" class="tarjeta-planeta planeta-suma seleccionado"
+                    data-operacion="suma" type="button">
+                    <img alt="" aria-hidden="true" class="planeta-ilustracion" src="img/planeta-suma.svg">
+                    <span class="planeta-simbolo">+</span>
+                    <span class="planeta-titulo">Planeta Suma</span>
+                    <span class="planeta-detalle">¡Une cantidades y descubre resultados!</span>
+                </button>
+
+                <button aria-pressed="false" class="tarjeta-planeta planeta-resta"
+                    data-operacion="resta" type="button">
+                    <img alt="" aria-hidden="true" class="planeta-ilustracion" src="img/planeta-resta.svg">
+                    <span class="planeta-simbolo">−</span>
+                    <span class="planeta-titulo">Planeta Resta</span>
+                    <span class="planeta-detalle">¡Resuelve cuánto queda!</span>
+                </button>
+
+                <button aria-pressed="false" class="tarjeta-planeta planeta-multiplicacion"
+                    data-operacion="multiplicacion" type="button">
+                    <img alt="" aria-hidden="true" class="planeta-ilustracion" src="img/planeta-multiplicacion.svg">
+                    <span class="planeta-simbolo">×</span>
+                    <span class="planeta-titulo">Planeta Multiplicación</span>
+                    <span class="planeta-detalle">¡Multiplica tu poder matemático!</span>
+                </button>
+
+                <button aria-pressed="false" class="tarjeta-planeta planeta-division"
+                    data-operacion="division" type="button">
+                    <img alt="" aria-hidden="true" class="planeta-ilustracion" src="img/planeta-division.svg">
+                    <span class="planeta-simbolo">÷</span>
+                    <span class="planeta-titulo">Planeta División</span>
+                    <span class="planeta-detalle">¡Reparte y encuentra la respuesta!</span>
+                </button>
+
+            </div>
+
+            <!-- Acción para explorar el planeta -->
+            <div class="mapa-accion">
+
+                <p aria-live="polite" id="mensaje-planeta">
+                    Has seleccionado el Planeta Suma.
+                </p>
+
+                <button class="boton-principal" id="btn-elegir-planeta" type="button">
+                    Explorar este planeta
+                    <span aria-hidden="true">➜</span>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Archivos JavaScript -->
+    <script src="js/navegacion.js" defer></script>
+    <script defer src="js/jugadores.js"></script>
+<script src="js/interfaz-explorador.js" defer></script>
+    <script src="js/repositorio.js" defer></script>
+    <script defer src="js/selector-tarjetas.js"></script>
+    <script defer src="js/mapa.js"></script>
+
+</body>
+</html>
